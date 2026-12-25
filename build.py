@@ -44,7 +44,7 @@ def page(lang, path, title, desc, body, alt):
 </head>
 <body>
 <header class="top"><div class="in">
-<a class="brand" href="./"><img src="{c['pre']}img/cda-logo-96.png" alt="" width="40" height="40">CDA <span>PLAYS</span></a>
+<a class="brand" href="./"><img src="{c['pre']}img/cda-logo-96.png" alt="" width="40" height="40"><span class="wm"><b>CDA</b><i>Plays</i></span></a>
 <nav>{nav}<a class="lang" href="{other}">{c['other_label']}</a></nav>
 </div></header>
 <main>
